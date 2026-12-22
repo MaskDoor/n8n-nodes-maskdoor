@@ -1,0 +1,58 @@
+{
+  "name": "n8n-nodes-maskdoor",
+  "version": "0.1.0",
+  "description": "Ship AI. Never leak client data. Tokenize outbound customer data and restore it when your systems write back.",
+  "license": "MIT",
+  "homepage": "https://maskdoor.com",
+  "keywords": [
+    "n8n-community-node-package",
+    "maskdoor",
+    "n8n",
+    "privacy",
+    "gdpr"
+  ],
+  "author": {
+    "name": "MaskDoor",
+    "email": "legal@maskdoor.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maskdoor/n8n-nodes-maskdoor.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "tsc -p tsconfig.test.json && node --test test/requests.test.cjs",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/MaskdoorApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Maskdoor/Maskdoor.node.js"
+    ]
+  },
+  "release-it": {
+    "git": {
+      "tagName": "n8n-v${version}",
+      "commitMessage": "Release n8n node ${version}"
+    }
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.4.3",
+    "n8n-workflow": "*",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

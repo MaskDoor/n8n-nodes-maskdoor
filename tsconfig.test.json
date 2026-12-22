@@ -1,0 +1,11 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"outDir": "dist-test",
+		"rootDir": "nodes/Maskdoor",
+		"declaration": false,
+		"sourceMap": false,
+		"incremental": false
+	},
+	"include": ["nodes/Maskdoor/requests.ts"]
+}

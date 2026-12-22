@@ -1,0 +1,5 @@
+# Changelog
+
+## 0.1.0
+
+First version of the MaskDoor node. Text and JSON anonymize and restore, and chat complete through the proxy. Node type version 1.
