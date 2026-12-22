@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maskdoor/n8n-nodes-maskdoor.git"
+    "url": "git+https://github.com/MaskDoor/n8n-nodes-maskdoor.git"
   },
   "scripts": {
     "build": "n8n-node build",
