@@ -1,4 +1,4 @@
-# n8n-nodes-maskdoor
+# @maskdoor/n8n-nodes-maskdoor
 
 Ship AI. Never leak client data.
 
@@ -8,7 +8,7 @@ MaskDoor is the EU-hosted, RAM-only privacy layer between your AI agents and rea
 
 ## Installation
 
-In n8n, open Community nodes and install `n8n-nodes-maskdoor`.
+In n8n, open Community nodes and install `@maskdoor/n8n-nodes-maskdoor`.
 
 n8n Cloud shows the node after verification. Self-hosted n8n hides an unverified package unless `N8N_UNVERIFIED_PACKAGES_ENABLED=true`. Until the package is on npm, the HTTP calls in the [n8n guide](https://docs.maskdoor.com/automations/n8n-and-make) still work.
 

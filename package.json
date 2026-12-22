@@ -1,5 +1,5 @@
 {
-  "name": "n8n-nodes-maskdoor",
+  "name": "@maskdoor/n8n-nodes-maskdoor",
   "version": "0.1.0",
   "description": "Ship AI. Never leak client data. Tokenize outbound customer data and restore it when your systems write back.",
   "license": "MIT",
